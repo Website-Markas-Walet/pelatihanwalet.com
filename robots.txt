@@ -5,4 +5,4 @@ Disallow: /cms/
 Disallow: /wp-json/
 Disallow: /*.md$
 
-Sitemap: https://pelatihanwalet.com/sitemap_index.xml
+Sitemap: https://pelatihanwalet.com/sitemap.xml
