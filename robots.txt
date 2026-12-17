@@ -2,6 +2,7 @@ User-agent: *
 Allow: /
 
 Disallow: /cms/
+Disallow: /wp-json/
 Disallow: /*.md$
 
 Sitemap: https://pelatihanwalet.com/sitemap_index.xml
